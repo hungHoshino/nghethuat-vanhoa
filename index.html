@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghệ thuật | Văn hóa</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        body{
+            text-align:center;
+            background: linear-gradient(150deg, rgb(239, 231, 190), rgb(220, 227, 158), rgb(200, 228, 182));
+            
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        .background_content{
+            width:100%;
+            height:100%;
+            
+          
+            z-index: -1;
+            
+        }
+        .sreen{
+            width:1600px;
+            height: 800px;
+            z-index: 2;
+            margin-top: -800px;
+            position: relative;
+            z-index: 1;
+            
+            background: rgba(0 , 0, 0, 0.6);
+        }
+        .content_head{
+            width:1500px;
+            height:100px;
+            background: linear-gradient(150deg, rgb(18, 130, 5), rgb(3, 150, 12), rgb(119, 221, 3));
+            margin-top: -20px;
+            border-radius: 10px;
+            display: flex;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 20px;
+        }
+        .Logo_web{
+            width:400px;
+            height:70px;
+            background: linear-gradient(150deg, rgb(248, 0, 0), rgb(229, 106, 6), rgb(199, 139, 1));
+            margin-top: 17px;
+            margin-left: 20px;
+            border: 2px solid black;
+            border-radius: 2px 10px 2px 10px;
+            box-shadow: rgb(0 , 0, 0, 0.6) 0 5px 10px;
+            display: flex;
+
+        }
+        .Logo_web h1{
+            color:rgb(239, 228, 19);    
+            margin-left: 15px;
+            margin-top:20px;
+
+        }
+        .Logo_web p{
+            color:rgb(3, 3, 0);
+            font-size: 15px;
+            margin-top: 40px;
+        }
+        .Logo_web h2{
+            color:rgb(255, 255, 255);
+            background: linear-gradient(90deg, #ff416c, #ff4b2b, #1fa2ff, #12d8fa);
+            margin-top: 23px;
+            border-radius: 20px;
+            font-size: 30px;
+            margin-left: 5px;
+        }
+        .page_content{
+            width:900px;
+            height:70px;
+            background: rgb(49, 93, 2);
+            margin-top: 20px;
+            margin-left: 90px;
+            border-radius: 20px;
+            box-shadow: rgb(24, 22, 22) 0 4px 20px;
+            display: flex;
+           
+        }
+        .page_content button{
+            width:150px;
+            height:50px;
+            margin: 20px;
+            margin-top: 10px;
+            border-radius: 20px;
+            border: none;
+            background: rgb(43, 73, 8);
+            border-bottom: 2px solid #fff;
+            cursor: pointer;
+            transition: 0.5s;
+            
+            
+
+
+        }
+        .page_content button:hover{
+            box-shadow: rgba(244, 224, 5, 0.6) 0 5px 10px;
+        }
+        .page_content button a{
+            color:white;
+            text-decoration: white;
+            font-size: 20px;
+            transition: 0.5s;
+            
+
+        }
+        .page_content button :hover {
+            
+            color:antiquewhite;
+
+        }
+        .content_body{
+            text-align: center;
+
+        }
+        .content_body h1{
+            font-size: 30px;
+            background: linear-gradient(150deg, rgb(39, 138, 8), rgb(4, 106, 50));
+            width:160px;
+            height:40px;
+            margin-left: 650px;
+            border-radius: 15px;    
+            box-shadow: rgb(0, 0, 0,0.5) 0 6px 15px;
+            color:white;
+            
+        }
+        .content_timhieuchitiet{
+            width:800px;
+            height:200px;
+            background: rgba(154, 131, 131, 0.4);
+            color:white;
+            border-radius: 20px;
+            margin-top: 100px;
+            margin-left:350px ;
+            box-shadow: rgb(14, 226, 234) 0 5px 10px;
+            text-align: center;
+
+            
+        }
+        .content_timhieuchitiet p{
+            font-size: 20px;
+            color:black;
+            padding-top:20px;
+            margin-left: -600px;
+        }
+         .content_timhieuchitiet h4{
+            font-size: 20px;
+            margin-top: -45px;
+            margin-left: -340px;
+            color:red
+         }
+         .content_timhieuchitiet h2{
+            color:yellow;
+            margin-top: -50px;
+            margin-left: -240px;
+            font-size: 20px;
+
+         }
+        .text_gioithieu h3{
+            color:white;
+            font-size: 20px;
+            text-align: center;
+            width:70%;
+            margin-left: 120px;
+
+
+        }
+        .amthuc{
+            width:1500px;
+            height:600px;
+            background: linear-gradient(150deg, rgb(5, 120, 220), rgb(220, 4, 195), rgb(9, 175, 216));
+            
+            border-radius: 20px;
+            margin-top: 40px;
+            box-shadow: rgb(24, 22, 22) 0 10px 15px;
+           
+        }
+        .amthuc p{
+            font-size: 40px;
+            color:black;
+            margin-left: -900px;
+        }
+        .banhmi{
+            width:350px;
+            height:300px;
+            background: white;
+            margin-left: 120px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: rgb(239, 228, 19) 0 5px 15px;
+        }
+        
+        .btn_img_banhmi{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            border: none;
+            
+
+            margin-top:4px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+            background:white;
+        }
+        .btn_img_banhmi img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: -5px;
+            margin-top: -20px;
+
+            margin-top:4px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+        }
+        .btn_img_banhmi.open_img_banhmi img{
+            width:350px;
+            height:300px;
+            border-radius: 20px;
+            box-shadow:none;
+            margin-top: -6px;
+            margin-left: -106px;
+
+
+        }
+        
+        .banhmi img:hover{
+            transform: scale(1.04);
+        }
+        .banhmi h2{
+            font-size: 40px;
+            margin-top: -2px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        .btn_timhieuchitiet{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(150deg, rgb(240, 205, 8), rgb(235, 223, 11));
+            box-shadow: rgb(199, 139, 1) 0 4px 15px;
+            cursor: pointer;    
+            font-size: 20px;
+            margin-top: -5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: 0.6s;
+
+
+        }
+        .btn_timhieuchitiet:hover{
+            margin-top: -20px;
+            transform: scale(1.1);
+            
+        }
+        .background_banh_mi{
+            width: 1500px;
+            height:3250px;
+            background: rgba(0, 0, 0, 0.5);
+            margin-top: -2600px;
+            z-index: 2;
+            position: relative;
+            display: flex;
+            transition: 0.5s all ease;
+            
+        }
+        .card_banh_mi{
+            width:500px;
+            height:700px;
+            overflow: hidden;
+            color:black;
+            
+            background: linear-gradient(150deg, #ccc, #fff);
+            border-radius: 20px;
+            box-shadow: rgb(14, 226, 234) 0 5px 15px;
+            margin-left: 500px;
+            margin-top: 540px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+            
+        }
+        
+        .card_banh_mi img{
+            width:200px;
+            height:200px;
+            margin-left: 160px;
+            margin-top: 10px;
+            border-radius: 10px;
+            border: 2px solid #fff;
+            display: flex;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+
+        }
+        .close_card_banhmi{
+            width:50px;
+            height:50px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            background: linear-gradient(150deg, rgb(245, 24, 24), rgb(90, 14, 14));
+            margin-top: 10px;
+            margin-left: 400px;
+            color:white;
+            cursor: pointer;
+            transition: 0.4s;
+            
+        }
+        .close_card_banhmi:hover{
+            transform: scale(1.1);
+        }
+        
+        .close_card_banhmi i{
+            font-size: 20px;
+        }
+        .card_banh_mi h1{
+            color:white;
+            margin-left: 20px;
+        }
+        .card_banh_mi p{
+            font-size: 20px;
+        }
+        .background_banh_mi.hide_banhmi{
+            visibility: hidden;
+            opacity: 0;
+
+        }
+        .phobo{
+            width:350px;
+            height:300px;
+            background: white;
+            margin-left: 60px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: rgb(239, 228, 19) 0 5px 15px;   
+             margin-left: 560px;   
+             margin-top: -460px; 
+
+        }
+        .btn_img_phobo{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            border: none;
+            
+
+            margin-top:5px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+            background:white;
+           
+        }
+        .btn_img_phobo img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            border: none;
+            
+
+            margin-top:4px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+            background:white;
+            transition: 0.4s;
+        }
+        .btn_img_phobo img:hover{
+            transform: scale(1.04);
+
+        }
+        .btn_img_phobo.open_img_pho_bo img{
+            width:350px;
+            height:304px;
+            border-radius: 1px;
+            margin-left: -107px;
+            margin-top: -10px;
+        }
+        .background_phobo{
+            width:100%;
+            height:3250px;
+            background: rgba(0, 0, 0, 0.6)   ;
+            margin-top: -3250px;
+            z-index: 2;
+            position: relative;
+            display: flex;
+            transition: all 0.5s ease;
+
+        }
+        .card_pho_bo{
+            width:500px;
+            height:600px;
+            border-radius: 20px;
+            box-shadow: rgb(222, 175, 6) 0 5px 15px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            margin-left: 500px;
+            margin-top: 600px;
+            overflow: hidden;
+            
+          
+
+        }
+        .card_pho_bo h1{
+            color:#000000;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        .card_pho_bo img{
+            width:200px;
+            height:200px;
+            margin-top: 20px;
+            border-radius: 20px;
+            border: 2px solid #fff;
+            margin-left: 20px;
+            box-shadow: rgb(199, 139, 1) 0 15px 15px;
+
+
+        }
+        .close_card_phobo{
+            width:50px;
+            height:50px;
+            background: linear-gradient(150deg, rgb(214, 12, 12),rgb(100, 9, 9));
+            border-radius: 50%;
+            border: 2px solid #fff;
+            color:white;
+            margin-top:10px;
+
+            margin-left: 400px;
+            cursor: pointer;
+            transition: 0.5s;
+            
+
+
+
+        }
+        .close_card_phobo:hover{
+            transform: scale(1.1);
+        }
+        .close_card_phobo i{
+            font-size: 20px;
+        }
+        .background_phobo.hide_background_phobo{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .btn_timhieuchitiet_phobo{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(150deg, rgb(240, 205, 8), rgb(235, 223, 11));
+            box-shadow: rgb(199, 139, 1) 0 4px 15px;
+            cursor: pointer;    
+            font-size: 20px;
+            margin-top: -5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: 0.6s;
+
+
+        }
+        .btn_timhieuchitiet_phobo:hover{
+            margin-top: -20px;
+            transform: scale(1.1);
+
+            
+        }
+        .banhxeo{
+            width:350px;
+            height:300px;
+            background: white;
+            margin-left: 60px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: rgb(239, 228, 19) 0 5px 15px;   
+             margin-left: 1000px;   
+             margin-top: -460px; 
+
+        }
+        .btn_img_banhxeo{
+             width:150px;
+            height:150px;
+            border-radius: 50%;
+            border: none;
+            
+
+            margin-top:4px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+            background:white;
+        }
+        .btn_img_banhxeo img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            border: none;
+            
+
+            margin-top:4px;
+            box-shadow: rgb(199, 139, 1)0 5px 10px;
+            transition: 0.3s;
+            background:white;
+            transition: 0.4s;
+        }
+        .btn_img_banhxeo img:hover{
+            transform: scale(1.04);
+        }
+        .banhxeo h2{
+            font-size: 25px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .btn_timhieuchitiet_banhxeo{
+            width:200px;
+            height:40px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(150deg, rgb(240, 205, 8), rgb(235, 223, 11));
+            box-shadow: rgb(199, 139, 1) 0 4px 15px;
+            cursor: pointer;    
+            font-size: 20px;
+            margin-top: -5px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: 0.6s;
+        }
+        .btn_timhieuchitiet_banhxeo:hover{
+            margin-top: -20px;
+            transform: scale(1.1);
+        }
+        .btn_img_banhxeo.open_img_banhxeo img{
+            width:350px;
+            height:304px;
+            border-radius: 1px;
+            margin-left: -107px;
+            margin-top: -10px;
+
+        }
+        .background_banhxeo{
+            width: 100%;
+            height:3250px;
+            background: rgba(0, 0, 0, 0.6);
+            margin-top: -3250px;
+            z-index: 2;
+            position: relative;
+            display: flex;
+            transition: 0.5s;
+        }
+        .card_banh_xeo{
+            width:500px;
+            height:600px;
+            background: linear-gradient(150deg, #fff, #ccc);
+            margin-left: 500px;
+            border-radius: 20px;
+            box-shadow: rgb(243, 220, 11) 0 5px 15px;
+            margin-top:600px ;
+           
+        }
+        .card_banh_xeo img{
+            width:200px;
+            height:200px;
+            margin-top:20px;
+            border-radius: 20px;
+            border: solid 2px #fff;
+            margin-left: 155px;
+            display: flex;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+
+        }
+        .close_card_banhxeo{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            border: 2px solid #000000;
+            background: linear-gradient(150deg, rgb(225, 0, 0), rgb(100, 1, 1));
+            margin-left: 400px;
+            margin-top: 20px;
+            color:white;
+            transition: 0.5s;
+        }
+        .close_card_banhxeo:hover{
+            transform: scale(1.1);
+        }
+        .close_card_banhxeo i{
+            font-size: 20px;
+        }
+        .background_banhxeo.hide_banhxeo{
+            visibility: hidden;
+            opacity: 0;
+
+        }
+        .btn_video1{
+            width:150px;
+            height:40px;
+            
+            border-radius: 10px;
+            border: 2px solid #fff;
+            background:linear-gradient(150deg, rgb(212, 9, 9), rgb(92, 50, 5));
+            margin: 20px;
+            
+            margin-top: 100px;
+            margin-left: -890px;
+            transition: 0.4s;
+            cursor: pointer;
+            z-index: 1;
+            position: relative;
+
+            
+        
+
+        }
+        .btn_video1:hover{
+            transform: scale(1.2);
+            
+        }
+        .btn_video1 a{
+            text-decoration: white;
+            color:white;
+
+        }
+        .btn_video2{
+             width:150px;
+            height:40px;
+            
+            border-radius: 10px;
+            border: 2px solid #fff;
+            background:linear-gradient(150deg, rgb(212, 9, 9), rgb(92, 50, 5));
+            margin: 20px;
+            
+            margin-top: 100px;
+            
+            transition: 0.4s;
+            cursor: pointer;
+            z-index: 1;
+            position: relative;
+        }
+        .btn_video2:hover{
+            transform: scale(1.2);
+            
+        }
+        .btn_video2 a{
+            text-decoration: white;
+            color:white;
+
+        }
+        .btn_video3{
+            width:150px;
+            height:40px;
+            
+            border-radius: 10px;
+            border: 2px solid #fff;
+            background:linear-gradient(150deg, rgb(212, 9, 9), rgb(92, 50, 5));
+            margin: 20px;
+            
+            margin-top: 101px;
+            margin-left: 900px;
+            
+            transition: 0.4s;
+            cursor: pointer;
+        }
+        .btn_video3:hover{
+            transform: scale(1.2);
+            
+        }
+        .btn_video3 a{
+            text-decoration: white;
+            color:white;
+
+        }
+        .card_trangphuc{
+            width:98%;
+            height:500px;
+            background: linear-gradient(150deg, rgb(37, 211, 7), rgb(233, 134, 6), rgb(225, 233, 14));
+            margin-top: 150px;
+            margin-left: 10px;
+            border-radius: 20px;
+            box-shadow:rgb(0, 0, 0, 1) 0 10px 15px;
+            
+        }
+        .card_trangphuc h2{
+            font-size: 40px;
+            margin-top: 40px;
+            margin-left: -1100px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            
+           
+        }
+        .nonla{
+            width:350px;
+            height:300px;
+           
+            
+            
+            margin-left: 300px;
+            border-radius: 20px;
+            background: black;
+            box-shadow: rgb(14, 226, 234) 0 10px 15px;
+            color:white;
+
+        }
+        .img_nonla{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: 20px;
+            box-shadow: rgb(238, 183, 3) 0 10px 15px;
+        }
+        .img_nonla img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            box-shadow: rgb(252, 224, 8) 0 5px 15px;
+            cursor: pointer;
+            margin-top: 10px;
+
+            transition: 0.4s;   
+        }
+        .img_nonla  img:hover {
+            transform: scale(1.04);
+        }
+        .nonla h2{
+            color:white;
+           
+
+
+        
+        }
+
+        .btn_open_nonla{
+            width:250px;
+            height:40px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: rgb(199, 139, 1) 0 10px 20px;
+            background: linear-gradient(150deg, rgb(229, 179, 1),rgb(227, 224, 15));
+            margin-top: 30px;
+            margin-left: 50px;
+            display: flex;
+            cursor: pointer;
+            transition: 0.5s;
+
+
+        }
+        .btn_open_nonla h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 40px;
+            font-size: 20px;
+            margin-top: 10px;
+
+            
+        }
+        .btn_open_nonla:hover{
+            transform: scale(1.1);
+            margin-top: 16px;
+        }
+        .img_nonla.open_img_nonla  img{
+            width:350px;
+            height:300px;
+            border-radius: 1px;
+            z-index: 2;
+            position: relative;
+            border-radius: 20px;
+            margin-top: -1px;
+            margin-left: -100px;
+
+
+        }
+        .background_nonla{
+            width: 100%;
+            height:3250px;
+            background: rgba(0 , 0, 0, 0.6);
+            z-index: 2;
+            position: relative;
+            margin-top: -3250px;
+            display: flex;
+            transition: all 0.4s ease;
+
+
+
+
+        }
+        .card_nonla{
+            width:500px;
+            height: 500px;
+            overflow: hidden;
+            box-shadow: rgb(199, 139, 1) 0 5px 10px;
+            border-radius: 20px;
+            margin-top: 1350px;
+            margin-left: 500px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            color:#000000;
+
+        }
+        .close_card_nonla{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(228, 0, 0), rgb(111, 5, 5));
+            border: 2px solid black;
+            color:white;
+            margin-left: 400px;
+            margin-top: 20px;
+            transition: 0.4s;
+            
+        }
+        .close_card_nonla:hover{
+            transform: scale(1.1);
+        }
+        .close_card_nonla i{
+            font-size: 20px;
+            
+        }
+        .card_nonla img{
+            width:250px;
+            height:200px;
+            border-radius: 20px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+
+
+        }
+        .background_nonla.hide_background_nonla{
+            visibility: hidden;
+            opacity: 0;
+
+        }
+        .nonla h2 {
+            color: #fff;
+            font-size: 32px;
+            margin: 0; /* Bỏ margin-left âm / lệch */
+            margin-top: 10px;
+        }
+        .aodai{
+            width:350px;
+            height:300px;
+           
+            
+            
+            margin-left: 750px;
+            border-radius: 20px;
+            margin-top: -300px;
+            background: black;
+            box-shadow: rgb(14, 226, 234) 0 10px 15px;
+            color:white;
+            overflow: hidden;
+        }
+        .img_aodai{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: 20px;
+            box-shadow: rgb(238, 183, 3) 0 10px 15px;
+        }
+        .img_aodai img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            box-shadow: rgb(252, 224, 8) 0 5px 15px;
+            cursor: pointer;
+           
+
+            transition: 0.4s;   
+        }
+        .img_aodai img:hover {
+            transform: scale(1.04);
+        }
+        .img_aodai.open_img_aodai  img{
+            width:350px;
+            height:300px;
+            border-radius: 1px;
+            z-index: 2;
+            position: relative;
+            border-radius: 20px;
+            margin-top: -20px;
+            margin-left: -100px;
+
+
+        }
+        .aodai h2{
+             color: #fff;
+            font-size: 32px;
+            margin: 0; /* Bỏ margin-left âm / lệch */
+            margin-top: 10px;
+        }
+        .btn_open_aodai{
+            width:250px;
+            height:40px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: rgb(199, 139, 1) 0 10px 20px;
+            background: linear-gradient(150deg, rgb(229, 179, 1),rgb(227, 224, 15));
+            margin-top: 10px;
+            margin-left: 50px;
+            display: flex;
+            cursor: pointer;
+            transition: 0.5s;
+
+
+        }
+        .btn_open_aodai h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 40px;
+            font-size: 20px;
+            margin-top: 10px;
+
+            
+        }
+        .btn_open_aodai:hover{
+            transform: scale(1.1);
+            margin-top: -7px;
+        }
+        .background_aodai{
+            width: 100%;
+            height:3250px;
+            background: rgba(0 , 0, 0, 0.6);
+            z-index: 2;
+            position: relative;
+            margin-top: -3250px;
+            display: flex;
+           transition: all 0.4s ease;
+
+
+
+
+        }
+        .card_aodai{
+            width:500px;
+            height: 500px;
+            overflow: hidden;
+            box-shadow: rgb(199, 139, 1) 0 5px 10px;
+            border-radius: 20px;
+            margin-top: 1350px;
+            margin-left: 500px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            color:#000000;
+
+        }
+        .close_card_aodai{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(228, 0, 0), rgb(111, 5, 5));
+            border: 2px solid black;
+            color:white;
+            margin-left: 400px;
+            margin-top: 20px;
+            transition: 0.4s;
+            
+        }
+        .close_card_aodai:hover{
+            transform: scale(1.1);
+        }
+        .close_card_aodai i{
+            font-size: 20px;
+            
+        }
+        .card_aodai img{
+            width:250px;
+            height:200px;
+            border-radius: 20px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+
+
+        }
+        .background_aodai.hide_background_aodai{
+            visibility: hidden;
+            opacity: 0;
+
+
+        }
+        .card_langnghe{
+            width:98%;
+            height:500px;
+            background: linear-gradient(150deg, rgb(206, 221, 228), rgb(108, 105, 109), rgb(215, 177, 177));
+            overflow: hidden;
+            margin-left: 10px;
+            border-radius: 20px;
+            margin-top: 100px;
+        }
+        .card_langnghe h2{
+           
+            font-size: 40px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            display: flex;
+            margin-left: 40px;
+
+        }
+        .gom_battrang{
+            width:350px;
+            height:300px;
+           
+            
+            
+            margin-left: 150px;
+            border-radius: 20px;
+            
+            background: linear-gradient(150deg, rgb(253, 12, 12), rgb(220, 240, 8), rgb(27, 210, 21), rgb(11, 114, 225), rgb(160, 8, 206));
+            box-shadow: rgb(0, 0, 0) 0 10px 15px;
+            color:white;
+            overflow: hidden;
+        }
+        .img_gom_battrang{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: 20px;
+            box-shadow: rgb(255, 254, 250) 0 10px 15px;
+        }
+        .img_gom_battrang img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            box-shadow: rgb(255, 255, 255) 0 5px 15px;
+            cursor: pointer;
+           
+
+            transition: 0.4s;   
+        }
+        .img_gom_battrang img:hover {
+            transform: scale(1.04);
+        }
+        .img_gom_battrang.open_img_gom_battrang  img{
+            width:350px;
+            height:300px;
+            border-radius: 1px;
+            z-index: 2;
+            position: relative;
+            border-radius: 20px;
+            margin-top: -20px;
+            margin-left: -100px;
+
+
+        }
+        .gom_battrang h2{
+            font-size: 25px;
+            margin-left:60px;
+        }
+        .btn_open_gom_battrang{
+            width:250px;
+            height:40px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: rgb(199, 139, 1) 0 10px 20px;
+            background: linear-gradient(150deg, rgb(226, 170, 14),rgb(251, 199, 11));
+            margin-top: 10px;
+            margin-left: 50px;
+            display: flex;
+            cursor: pointer;
+            transition: 0.5s;
+
+
+        }
+        .btn_open_gom_battrang h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 40px;
+            font-size: 20px;
+            margin-top: 10px;
+
+            
+        }
+        .btn_open_gom_battrang:hover{
+            transform: scale(1.1);
+            margin-top: -7px;
+        }
+        .background_gom_battrang {
+            width: 100%;
+            height:3250px;
+            background: rgba(0 , 0, 0, 0.6);
+            z-index: 2;
+            position: relative;
+            margin-top: -3250px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_gom_battrang{
+            width:500px;
+            height: 700px;
+            overflow: hidden;
+            box-shadow: rgb(199, 139, 1) 0 5px 10px;
+            border-radius: 20px;
+            margin-top: 1895px;
+            margin-left: 500px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            color:#000000;
+        }
+        .close_card_gom_battrang{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(228, 0, 0), rgb(111, 5, 5));
+            border: 2px solid black;
+            color:white;
+            margin-left: 400px;
+            margin-top: 20px;
+            transition: 0.4s;
+            
+        }
+        .close_card_gom_battrang:hover{
+          transform: scale(1.1);
+        }
+        .close_card_gom_battrang i{
+            font-size: 20px;
+            
+        }
+        .card_gom_battrang img{
+            width:250px;
+            height:200px;
+            border-radius: 20px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+        }
+        .background_gom_battrang.hide_background_gom_battrang{
+            visibility: hidden;
+            opacity: 0;
+        }  
+        .dongho{
+             width:350px;
+            height:300px;
+           
+            
+            
+            margin-left: 550px;
+            border-radius: 20px;
+            margin-top: -300px;
+            
+            background: linear-gradient(150deg, rgb(253, 12, 12), rgb(220, 240, 8), rgb(27, 210, 21), rgb(11, 114, 225), rgb(160, 8, 206));
+            box-shadow: rgb(0, 0, 0) 0 10px 15px;
+            color:white;
+            overflow: hidden;
+        }
+        .img_dongho{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: 20px;
+            box-shadow: rgb(255, 254, 250) 0 10px 15px;
+        }
+        .img_dongho img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            box-shadow: rgb(255, 255, 255) 0 5px 15px;
+            cursor: pointer;
+           
+
+            transition: 0.4s;   
+        }
+        .img_dongho img:hover {
+            transform: scale(1.04);
+        }
+        .img_dongho.open_img_dongho  img{
+            width:350px;
+            height:300px;
+            border-radius: 1px;
+            z-index: 2;
+            position: relative;
+            border-radius: 20px;
+            margin-top: -20px;
+            margin-left: -100px;
+
+
+        }
+        .dongho h2{
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        .btn_open_dongho{
+            width:250px;
+            height:40px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: rgb(199, 139, 1) 0 10px 20px;
+            background: linear-gradient(150deg, rgb(226, 170, 14),rgb(251, 199, 11));
+            margin-top: 30px;
+            margin-left: 50px;
+            display: flex;
+            cursor: pointer;
+            transition: 0.5s;
+
+
+        }
+        .btn_open_dongho h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 40px;
+            font-size: 20px;
+            margin-top: 10px;
+
+            
+        }
+        .btn_open_dongho:hover{
+            transform: scale(1.1);
+            margin-top: 22px;
+        }
+        .background_dongho{
+            width: 100%;
+            height:3250px;
+            background: rgba(0 , 0, 0, 0.6);
+            z-index: 2;
+            position: relative;
+            margin-top: -3250px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_dongho{
+            width:500px;
+            height: 700px;
+            overflow: hidden;
+            box-shadow: rgb(199, 139, 1) 0 5px 10px;
+            border-radius: 20px;
+            margin-top: 1795px;
+            margin-left: 500px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            color:#000000;
+        }
+        .close_card_dongho{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(228, 0, 0), rgb(111, 5, 5));
+            border: 2px solid black;
+            color:white;
+            margin-left: 400px;
+            margin-top: 20px;
+            transition: 0.4s;
+            
+        }
+        .close_card_dongho:hover{
+          transform: scale(1.1);
+        }
+        .close_card_dongho i{
+            font-size: 20px;
+            
+        }
+        .card_dongho img{
+            width:250px;
+            height:200px;
+            border-radius: 20px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+        }
+        .background_dongho.hide_background_dongho{
+            
+            visibility: hidden;
+            opacity:0;
+        }
+        .quangphucau{
+             width:350px;
+            height:300px;
+           
+            
+            
+            margin-left:950px;
+            border-radius: 20px;
+            margin-top: -300px;
+            
+            background: linear-gradient(150deg, rgb(253, 12, 12), rgb(220, 240, 8), rgb(27, 210, 21), rgb(11, 114, 225), rgb(160, 8, 206));
+            box-shadow: rgb(0, 0, 0) 0 10px 15px;
+            color:white;
+            overflow: hidden;
+        }
+        .quangphucau h2{
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        .img_quangphucau{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            margin-left: 100px;
+            margin-top: 20px;
+            box-shadow: rgb(255, 254, 250) 0 10px 15px;
+        }
+        .img_quangphucau img{
+            width:150px;
+            height:150px;
+            border-radius: 50%;
+            box-shadow: rgb(255, 255, 255) 0 5px 15px;
+            cursor: pointer;
+           
+
+            transition: 0.4s;   
+        }
+        .img_quangphucau img:hover {
+            transform: scale(1.04);
+        }
+        .img_quangphucau.open_img_quangphucau  img{
+            width:350px;
+            height:300px;
+            border-radius: 1px;
+            z-index: 2;
+            position: relative;
+            border-radius: 20px;
+            margin-top: -20px;
+            margin-left: -100px;
+
+
+        }
+        .btn_open_quangphucau{
+            width:250px;
+            height:40px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: rgb(199, 139, 1) 0 10px 20px;
+            background: linear-gradient(150deg, rgb(226, 170, 14),rgb(251, 199, 11));
+            margin-top: 30px;
+            margin-left: 50px;
+            display: flex;
+            cursor: pointer;
+            transition: 0.5s;
+
+
+        }
+        .btn_open_quangphucau h3{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-left: 40px;
+            font-size: 20px;
+            margin-top: 10px;
+
+            
+        }
+        .btn_open_quangphucau:hover{
+            transform: scale(1.1);
+            margin-top: 22px;
+        }
+        .background_quangphucau{
+             width: 100%;
+            height:3250px;
+            background: rgba(0 , 0, 0, 0.6);
+            z-index: 2;
+            position: relative;
+            margin-top: -3250px;
+            display: flex;
+            transition: all 0.4s ease;
+        }
+        .card_quangphucau{
+            width:500px;
+            height: 700px;
+            overflow: hidden;
+            box-shadow: rgb(199, 139, 1) 0 5px 10px;
+            border-radius: 20px;
+            margin-top: 1795px;
+            margin-left: 500px;
+            background: linear-gradient(150deg, #ccc, #fff);
+            color:#000000;
+        }
+        .close_card_quangphucau{
+            width:40px;
+            height:40px;
+            border-radius: 50%;
+            background: linear-gradient(150deg, rgb(228, 0, 0), rgb(111, 5, 5));
+            border: 2px solid black;
+            color:white;
+            margin-left: 400px;
+            margin-top: 20px;
+            transition: 0.4s;
+            
+        }
+        .close_card_quangphucau:hover{
+          transform: scale(1.1);
+        }
+        .close_card_quangphucau i{
+            font-size: 20px;
+            
+        }
+        .card_quangphucau img{
+            width:250px;
+            height:200px;
+            border-radius: 20px;
+            box-shadow: rgb(199, 139, 1) 0 10px 15px;
+        }
+        .background_quangphucau.hide_background_quangphucau{
+            visibility: hidden;
+            opacity: 0;
+        }
+        .end_content{
+            width: 100%;
+            height:300px;
+            background: linear-gradient(150deg, rgb(33, 234, 7), rgb(4, 117, 17));
+            overflow: hidden;
+            margin-top: 500px;
+            box-shadow: rgb(0, 0, 0) 0 5px 15px;
+        }
+        .text_end{
+            width:800px;
+            height:200px;
+            background: rgb(53, 130, 2);
+            margin-top: 50px;
+            margin-left: 30px;
+            border-radius: 20px;
+            box-shadow: rgba(0 , 0, 0, 0.6) 0 6px 10px;
+
+        }
+        .nguoi_lam{
+            display: flex;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 20px;
+            margin-left: 20px;
+
+        }
+        .nguoi_lam p{
+            color:#ccc;
+
+        }
+        .nguoi_lam img{
+            width:50px;
+            height:50px;
+            border-radius: 50%; 
+            margin-top: 5px;
+            margin-left: 20px;
+            border: 3px solid black;
+            transition: 0.2s;
+        }
+        .nguoi_lam img:hover{
+            transform: scale(3) ;
+        }
+        .text_end h3{
+            color:#ccc;
+            margin-left: -470px;
+
+        }
+        .text_end h2{
+            color:#ccc;
+            margin-left: -300px;
+            
+        }
+        .text_end a{
+            text-decoration: #12d8fa;
+            cursor: pointer;
+            padding-left: 500px;
+            display: flex;
+            margin-top: -40px;
+        }
+        .logo_end{
+            width:610px;
+            height:200px;
+            display: flex;
+            margin-left: 870px;
+            margin-top: -200px;
+            background: white;
+            border-radius: 20px;
+            box-shadow:rgba(0 , 0, 0, 0.6) 0 5px 10px;
+
+        }
+        .logo_end h1{
+            color:white;
+            background: linear-gradient(150deg, rgb(20, 105, 234), rgba(146, 4, 223, 0.992), rgba(234, 8, 250, 0.175));
+            height:40px;
+            font-size: 40px;
+            margin-left: 20px;
+            border-radius: 20px;
+            width:400px;
+            margin-top: 80px;
+            box-shadow: rgb(11, 114, 225) 0 20px 20px;
+        }
+        .logo_end p{
+            font-size: 30px;
+            margin-left:5px ;
+            margin-top: 90px;
+
+        }
+        .logo_end h2{
+            font-size: 40px;
+            background: linear-gradient(150deg, rgb(94, 235, 12), rgb(205, 231, 12), rgba(237, 133, 6, 0.967));
+            height:40px;
+            border-radius: 20px;
+            margin-top:80px;
+            width:300px;
+            box-shadow: rgb(201, 14, 73) 0 20px 20px;
+        }
+        .logo_end img{
+            margin-left: 40px;
+            height:80%;
+            margin-top: 10px;
+        }
+        .back{
+            width:200px;
+            display:flex;
+            height:50px;
+            margin-top: -700px;
+            margin-left: 650px;
+            border-radius: 10px;
+            border: none;
+            background: none;
+            
+        }
+        .back a{
+            text-decoration: black;
+            color:black;
+            font-size: 40px;
+            transition: 0.4s;
+        }
+        .back i{
+            transition: 0.4s;
+        }
+        .back :hover {
+            margin-top: -20px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class = "content_head">
+        <div class = "Logo_web">
+            <h1>𝓝𝓰𝓱ệ 𝓽𝓱𝓾ậ𝓽</h1>
+            <p>&</p>
+            <h2>𝓥ă𝓷 𝓱ó𝓪</h2>
+        </div>
+        <div class = "page_content">
+            <button class = "btn_home">
+                <a href = "Vănhóa.html">Trang chủ</a>
+            </button>
+            <button class = "btn_music">
+                <a href = "Vănhóa_âmnhạc.html">ÂM nhạc</a>
+            </button>
+            <button class = "btn_movie">
+                <a href = "bộphim.html">Bộ phim</a>
+            </button>
+            <button class = "btn_explore">
+                <a href = "khampha.html">Khám phá</a>
+            </button>
+        </div>
+
+    </div>
+    <div class = "content_body">
+        <h1>Trang chủ</h1>
+        <div class = "content_timhieuchitiet">
+            <p>Tìm hiểu văn hóa </p>
+            <h4>Việt</h4>
+            <h2>Nam</h2>
+            <div class = "text_gioithieu">
+               <h3>Văm hóa Việt Nam mang đến nhiều nét đẹp về nhiều hàng mục khác nhau như ẩm thực 
+                như Ẩm thực, trang phục, nghệ thuật và các làng nghề truyền thống đa dạng.
+                Mỗi hạng mục để thể hiện nét đẹp tinh tế cho không gian văn hóa đặc sắc của đất Việt ta
+               </h3>
+            </div>
+
+
+
+            
+        </div>
+        <div class = "amthuc">
+            <p>Ẩm thực:</p>
+            <div class = "banhmi ">
+                <button class = "btn_img_banhmi ">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgVCvZVRIxLv8OegTtdidVceHzg5U8CoHYk-uAq0Xhtg&s=10">
+                </button>
+                
+                <h2>Bánh mì</h2>   
+                <button class = "btn_timhieuchitiet">Tìm hiểu chi tiết</button>
+
+                
+                
+
+            </div>
+            <button class = "btn_video1" type = "button">
+                <a href = "https://www.youtube.com/watch?v=v3yyiSGulok">Xem video</a>
+            </button>
+            <div class = "phobo ">
+                <button class = "btn_img_phobo">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc42eubPxnevE5iP7win44JAHxVCZEkZNz2VSpZpjbEA&s=10">
+                </button>
+                
+                <h2>Phở bò</h2>   
+                <button class = "btn_timhieuchitiet_phobo">Tìm hiểu chi tiết</button>
+
+                
+                
+
+            </div>
+            <button class = "btn_video2">
+                <a href = "https://www.youtube.com/watch?v=ftsQYS1fkOs">Xem video</a>
+            </button>
+            <div class = "banhxeo ">
+                <button class = "btn_img_banhxeo">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3t5kpP3DhwZPtDf1SBVV3hMN5-ksEF-wMpMxxWUovuA&s=10">
+                </button>
+                
+                <h2>Bánh xèo</h2>   
+                <button class = "btn_timhieuchitiet_banhxeo">Tìm hiểu chi tiết</button>
+
+                
+                
+
+            </div>
+            <button class = "btn_video3">
+                <a href = "https://www.youtube.com/watch?v=GOa1cilIVjA">Xem video</a>
+            </button>
+            
+        </div>
+        <div class = "trangphuc">
+            <div class = "card_trangphuc">
+                <h2>Trang phục</h2>
+                <div class = "nonla ">
+                    <div class = "img_nonla ">
+                        <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnOZZOCiNk4PuaNvkLCRqqFWOstsxURsvGHJTZanfKQ&s=10">
+                    </div>
+                    <h2>Nón lá</h2>
+                    <button class = "btn_open_nonla">
+                        <h3>Tìm hiểu chi tiết</h3>
+                    </button>
+
+                </div>
+                
+                <div class = "aodai ">
+                    <div class = "img_aodai ">
+                        <img src = "https://special.vietnamplus.vn/wp-content/uploads/2021/03/2909aodai2-1601344550-91.jpg">
+                    </div>
+                    <h2>Áo dài</h2>
+                    <button class = "btn_open_aodai">
+                        <h3>Tìm hiểu chi tiết</h3>
+                    </button>
+
+                </div>
+                
+            </div>
+            
+        </div>
+        <div class = "langnghe">
+            <div class = "card_langnghe">
+                <h2>Làng nghề</h2>
+                <div class = "gom_battrang ">
+                    <div class = "img_gom_battrang ">
+                        <img src = "https://hn.ss.bfcplatform.vn/tckt/2022/08/22A08032-1.jpg">
+                    </div>
+                    <h2>Làng gốm Bát Tràng</h2>
+                    <button class = "btn_open_gom_battrang">
+                        <h3>Tìm hiểu chi tiết</h3>
+                    </button>
+                </div>
+                <div class = "dongho ">
+                    <div class = "img_dongho ">
+                        <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPafCbYYoUSc0YcShnTMtO_GEiGyrHch-RdhDgMSOBBA&s=10">
+                    </div>
+                    <h2>Làng tranh dân gian Đông Hồ</h2>
+                    <button class = "btn_open_dongho">
+                        <h3>Tìm hiểu chi tiết</h3>
+                    </button>
+                </div>
+                <div class = "quangphucau ">
+                    <div class = "img_quangphucau ">
+                        <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQYgTWZkhr2epirRmoT0_i4kp0V7tAqur-aWx_D_6uw&s=10">
+                    </div>
+                    <h2>Làng hương Quảng Phú Cầu</h2>
+                    <button class = "btn_open_quangphucau">
+                        <h3>Tìm hiểu chi tiết</h3>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    <div class = "end_content">
+        <div class = "text_end">
+            <div class = "nguoi_lam">
+                <p>Người làm web: Hùng hoshino</p>
+                <img src = "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d422861fded188c320f1690012ef5811~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=d04997b6&x-expires=1796115600&x-signature=qNkJOSckMFrK4JU0Jh5Uk7poH6w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3">
+                
+
+            </div>
+            <h3>Lên ý tưởng: Vào ngày 27/11/2026</h3>
+            <h2>Tìm hiểu thêm về văn hóa tại các website :</h2>
+            <a href = " http://www.ichlinks.com/">  http://www.ichlinks.com/</a>
+        </div>
+        <div class = "logo_end">
+            <h1> Nghệ thuật</h1>
+            <p>&</p>
+            <h2>Văn hóa</h2>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLZsiL3f9ltxNLgRJsuO2mCZJExtft4USmHxqcUfCvnA&s=10">
+        </div>
+    </div>
+         
+    </div>
+    <button class = "back">
+        <a href = "Vănhóa.html">Quay lại <i class='bx bxs-up-arrow' ></i></a>
+    </button>
+
+
+    <div class = "background_banh_mi hide_banhmi">
+                <div class = "card_banh_mi">
+                    <button class = "close_card_banhmi">
+                        <i class='bx bx-x'></i>
+                    </button>
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgVCvZVRIxLv8OegTtdidVceHzg5U8CoHYk-uAq0Xhtg&s=10">
+                    <h1>Bánh mì</h1>
+                    <p>Tên gọi khác: Bánh mì thịt</p>
+                    <h4>Loại:Bánh mì kẹp</h4>
+                    <h3>Xuất xứ: Việt Nam</h3>
+                    <p>Vùng hoặc bang: Sài gòn-Tp Hồ Chí Minh</p>
+                    <p>Năm sáng chế: 1950</p>
+                    <p>Thành phần chính: Bột mì hoặc bột gạo, thịt, giò, bơ, pa tê, rau cùng nhiều loại gia vị</p>
+                    <p>Món ăn tương tự : Baguettle</p>
+                   
+                </div>
+               
+    </div>
+    <div class = "background_phobo hide_background_phobo">
+                <div class = "card_pho_bo">
+                    <button class = "close_card_phobo">
+                        <i class='bx bx-x'></i>
+                    </button>
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc42eubPxnevE5iP7win44JAHxVCZEkZNz2VSpZpjbEA&s=10">
+                    <h1>Phở bò</h1>
+                    
+                    <h4>Loại: Món mì gạo có nước dùng</h4>
+                    <h3>Xuất xứ: Việt Nam</h3>
+                    <p>Vùng hoặc bang: Hà Nội</p>
+                    <p>Nhiệt độ dùng: Nóng</p>
+                    
+                    <p>Thành phần chính: Bánh phở, nước dùng, thịt bò, hoặc thịt gà kèm một số loại gia vị khác</p>
+                    <p>Biến thể: Phở gà, phở tái, phở tái lăn, phở gầu, phở sốt vàng, phở chiên...</p>
+                   
+                </div>
+               
+    </div>
+    <div class = "background_banhxeo hide_banhxeo">
+                <div class = "card_banh_xeo">
+                    <button class = "close_card_banhxeo">
+                        <i class='bx bx-x'></i>
+                    </button>
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3t5kpP3DhwZPtDf1SBVV3hMN5-ksEF-wMpMxxWUovuA&s=10">
+                    <h1>Bánh xèo</h1>
+                     <p>Tên gọi khác:Bánh xèo miền Tây</p>
+
+                    
+                    <h3>Xuất xứ:Việt Nam</h3>
+                    <p>Vùng hoặc bang:Miền Trung</p>
+                    
+                    
+                    <p>Thành phần chính: Bột gạo, nước, bột nghệ, thịt heo, tôm, giá</p>
+                  
+                   
+    </div>
+              
+    </div>
+    <div class = "background_nonla hide_background_nonla">
+        <div class = "card_nonla">
+            <button class = "close_card_nonla">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnOZZOCiNk4PuaNvkLCRqqFWOstsxURsvGHJTZanfKQ&s=10">
+            <h1>Nón lá</h1>
+            <p>Tên gọi khác: Nón tơi</p>
+            <h4>Năm xuất hiện: thế kỉ XIII thời nhà Trần</h4>
+            <h3>Xuất xứ: Việt Nam</h3>
+            <p>Thành phần: cọ , lá buông, rơm, tre ..</p>
+        </div>
+    </div>
+    <div class = "background_aodai hide_background_aodai">
+        <div class = "card_aodai">
+            <button class = "close_card_aodai">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://special.vietnamplus.vn/wp-content/uploads/2021/03/2909aodai2-1601344550-91.jpg">
+            <h1>Áo dài</h1>
+            <p><strong>Tên gọi khác:</strong> Trang phục truyền thống Việt Nam</p>
+            <h4><strong>Đặc điểm:</strong> Áo dài thân, xẻ tà hai bên, mặc cùng quần dài</h4>
+            <h3><strong>Xuất xứ:</strong> Việt Nam</h3>
+            <p><strong>Chất liệu phổ biến:</strong> Lụa, gấm, voan, nhung...</p>
+            <p><strong>Dịp sử dụng:</strong> Lễ hội, ngày lễ, nghi thức truyền thống, sự kiện trang trọng</p>
+        </div>
+    </div>
+    <div class = "background_gom_battrang hide_background_gom_battrang">
+        <div class = "card_gom_battrang">
+            <button class = "close_card_gom_battrang">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://hn.ss.bfcplatform.vn/tckt/2022/08/22A08032-1.jpg">
+            <h1>Làng gốm Bát Tràng</h1>
+            <h2>Địa điểm: Nằm bên bờ sông Hồng, giáp ranh với các khu vực phía Nam/Đông Nam của Hà Nội</h2>
+            <h3>Hình thành: Nghề gốm ở Bát Tràng có lịch sử hàng trăm năm (từ khoảng thế kỷ XIV–XV), gắn với các dòng họ làm gốm di cư đến vùng bãi bồi ven sông Hồng giàu đất sét trắng.</h3>
+            <p>Di sản văn hóa:Năm 2024, làng nghề gốm sứ Bát Tràng cũng được ghi nhận vào Mạng lưới các thành phố thủ công sáng tạo thế giới</p>
+            <p>Điểm tham quan: Du khách thường ghé thăm khu làng cổ, chợ gốm, bảo tàng gốm, đình – chùa truyền thống và trải nghiệm tự tay vuốt, nặn, vẽ gốm.</p>
+        </div>
+    </div>
+    <div class = "background_dongho hide_background_dongho">
+        <div class = "card_dongho">
+            <button class = "close_card_dongho">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPafCbYYoUSc0YcShnTMtO_GEiGyrHch-RdhDgMSOBBA&s=10">
+            <h1>Làng tranh dân gian Đông Hồ</h1>
+            <p>Tên gọi khác: Làng Hồ</p>
+           
+            <h3>Di tích lâu đời: Nghề làm tranh Đông Hồ xuất hiện từ khoảng thế kỷ XVI. Xưa kia, cứ mỗi dịp giáp Tết Nguyên đán, người dân khắp vùng đồng bằng Bắc Bộ lại tìm về chợ tranh Đông Hồ mua tranh treo Tết để cầu may mắn, bình an và sung túc.</h3>
+            <p>Di sản văn hóa:Nghề làm tranh dân gian Đông Hồ đã được công nhận là Di sản văn hóa phi vật thể quốc gia và được Việt Nam lập hồ sơ trình UNESCO ghi danh là Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.</p>
+            <p>Điểm tham quan: Du khách thường ghé thăm khu làng cổ, chợ gốm, bảo tàng gốm, đình – chùa truyền thống và trải nghiệm tự tay vuốt, nặn, vẽ gốm.</p>
+        </div>
+    </div>
+    <div class = "background_quangphucau hide_background_quangphucau">
+        <div class = "card_quangphucau">
+            <button class = "close_card_quangphucau">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQYgTWZkhr2epirRmoT0_i4kp0V7tAqur-aWx_D_6uw&s=10">
+            <h1>Làng hương Quảng Phú Cầu</h1> 
+            <h3>Di tích lâu đời: Nghề làm tăm hương tại đây có lịch sử hơn 100 năm. Ban đầu từ nghề đan lát tre nứa dân dã, người dân dần chuyển sang làm tăm hương và mở rộng qua nhiều thôn trong làng.</h3>
+            <p>Vẻ đẹp: "Đóa hoa" tăm hương rực rỡ: Những bó tăm hương chụm đầu, xòe chân được xếp thành từng cụm tròn hoặc tạo hình nghệ thuật trên sân nhà, sân đình tạo nên khung cảnh sắc đỏ, vàng, hồng nổi bật. Hình ảnh lao động và sắc màu rực rỡ này từng xuất hiện trên nhiều tạp chí và hãng ảnh quốc tế..</p>
+            <p>Thời điểm thích hợp ghé thăm : Những ngày nắng ráo, đặc biệt vào buổi sáng sớm hoặc chiều muộn, hoặc dịp giáp Tết Nguyên đán khi không khí làm nghề nhộn nhịp nhất..</p>
+        </div>
+    </div>
+    
+    
+    <script>
+        var banhmi = document.querySelector('.btn_img_banhmi')
+        var banhmi_mi = document.querySelector('.banhmi img')
+        var chitiet_banhmi = document.querySelector('.background_banh_mi ')
+        var open_chitiet_banhmi = document.querySelector('.btn_timhieuchitiet')
+        var close_chitiet_banhmi = document.querySelector('.close_card_banhmi')
+        var phobo = document.querySelector('.btn_img_phobo')
+        var phobo_img = document.querySelector('.btn_img_phobo img')
+        var chitiet_phobo = document.querySelector('.background_phobo ')
+        var open_chitiet_phobo = document.querySelector('.btn_timhieuchitiet_phobo')
+        var close_chitiet_phobo = document.querySelector('.close_card_phobo')
+        var banhxeo = document.querySelector('.btn_img_banhxeo')
+        var open_banhxeo = document.querySelector('.btn_img_banhxeo img')
+        var background_banhxeo = document.querySelector('.background_banhxeo ')
+        var open_background_banhxeo = document.querySelector('.btn_timhieuchitiet_banhxeo')
+        var close_banhxeo_timhieuchitiet = document.querySelector('.close_card_banhxeo')
+        var nonla= document.querySelector('.img_nonla img')
+        var opennonla = document.querySelector('.img_nonla')
+        var back_nonla = document.querySelector('.background_nonla')
+        var open_nonla_bg = document.querySelector('.nonla button')
+        var close_nonla = document.querySelector('.close_card_nonla')
+        var aodai = document.querySelector('.img_aodai')
+        var open_aodai = document.querySelector('.img_aodai img')
+        var background_aodai = document.querySelector('.background_aodai')
+        var open_aodai_bg = document.querySelector('.btn_open_aodai')
+        var close_aodai_bg = document.querySelector('.close_card_aodai')
+        var gom_battrang = document.querySelector('.img_gom_battrang')
+        var open_gom_battrang = document.querySelector('.img_gom_battrang img')
+        var bg_gom_battrang = document.querySelector('.background_gom_battrang ')
+        var open_bg_gom_battrang = document.querySelector('.btn_open_gom_battrang')
+        var close_bg_gom_battrang = document.querySelector('.close_card_gom_battrang')
+        var dongho = document.querySelector('.img_dongho')
+        var open_dongho = document.querySelector('.img_dongho img')
+        var bg_dongho = document.querySelector('.background_dongho')
+        var open_bg_dongho = document.querySelector('.btn_open_dongho')
+        var close_bg_dongho = document.querySelector('.close_card_dongho')
+        var quangphucau = document.querySelector('.img_quangphucau')
+        var open_quangphucau = document.querySelector('.img_quangphucau img')
+        var bg_quangphucau = document.querySelector('.background_quangphucau')
+        var open_bg_quangphucau = document.querySelector('.btn_open_quangphucau')
+        var close_bg_quangphucau = document.querySelector('.close_card_quangphucau')
+        
+        function open_banhxeo_timhieuchitiet(){
+            background_banhxeo.classList.toggle('hide_banhxeo')
+        }
+        open_background_banhxeo.addEventListener('click', open_banhxeo_timhieuchitiet)
+        function close_banhxeo(){
+            background_banhxeo.classList.toggle('hide_banhxeo')
+        }
+        close_banhxeo_timhieuchitiet.addEventListener('click', close_banhxeo)
+        
+    
+        function open1(){
+            banhmi.classList.toggle('open_img_banhmi')
+        }
+        banhmi_mi.addEventListener('click', open1)
+        function open_banhmi(){
+            chitiet_banhmi.classList.toggle('hide_banhmi')
+        }
+        open_chitiet_banhmi.addEventListener('click', open_banhmi)
+        function closo_banhmi(){
+            chitiet_banhmi.classList.toggle('hide_banhmi')
+
+        }
+        close_chitiet_banhmi.addEventListener('click', closo_banhmi)
+        function open2(){
+            phobo.classList.toggle('open_img_pho_bo')
+        }
+        phobo_img.addEventListener('click', open2)
+        function open_phobo(){
+            chitiet_phobo.classList.toggle('hide_background_phobo')
+        }
+        open_chitiet_phobo.addEventListener('click', open_phobo)
+        function close_phobo(){
+            chitiet_phobo.classList.toggle('hide_background_phobo')
+        }
+        close_chitiet_phobo.addEventListener('click', close_phobo)
+        function open3(){
+            banhxeo.classList.toggle('open_img_banhxeo')
+        }
+        open_banhxeo.addEventListener('click', open3)
+        function open4(){
+            opennonla.classList.toggle('open_img_nonla')
+        }
+        nonla.addEventListener('click', open4)
+        function open_background_nonla(){
+            back_nonla.classList.toggle('hide_background_nonla')
+        }
+        open_nonla_bg.addEventListener('click', open_background_nonla)
+        function close_background_nonla(){
+            back_nonla.classList.toggle('hide_background_nonla')
+        }
+        close_nonla.addEventListener('click', close_background_nonla)
+        function open5(){
+            aodai.classList.toggle('open_img_aodai')
+        }
+        open_aodai.addEventListener('click', open5)
+        function open_bg_aodai(){
+            background_aodai.classList.toggle('hide_background_aodai')
+        }
+        open_aodai_bg.addEventListener('click', open_bg_aodai)
+        function close_bg_aodai(){
+            background_aodai.classList.toggle('hide_background_aodai')
+
+        }
+        close_aodai_bg.addEventListener('click', close_bg_aodai)
+        function open6(){
+            gom_battrang.classList.toggle('open_img_gom_battrang')
+        }
+        open_gom_battrang.addEventListener('click', open6)
+        function open_bg_battrang(){
+            bg_gom_battrang.classList.toggle('hide_background_gom_battrang')
+        }
+        open_bg_gom_battrang.addEventListener('click', open_bg_battrang)
+        function close_bg_battrang(){
+            bg_gom_battrang.classList.toggle('hide_background_gom_battrang')
+        }
+        close_bg_gom_battrang.addEventListener('click', close_bg_battrang)
+        function open7(){
+            dongho.classList.toggle('open_img_dongho')
+        }
+        open_dongho.addEventListener('click', open7)
+        function open_bg_dongho1(){
+            bg_dongho.classList.toggle('hide_background_dongho')
+        }
+        open_bg_dongho.addEventListener('click', open_bg_dongho1)
+        function close_bg_dongho1(){
+            bg_dongho.classList.toggle('hide_background_dongho')
+        }
+        close_bg_dongho.addEventListener('click', close_bg_dongho1)
+        function open8(){
+            quangphucau.classList.toggle('open_img_quangphucau')
+        }
+        open_quangphucau.addEventListener('click', open8)
+        function open_quangphucau_bg(){
+            bg_quangphucau.classList.toggle('hide_background_quangphucau')
+        }
+        open_bg_quangphucau.addEventListener('click', open_quangphucau_bg)
+        function close_quangphucau_bg(){
+            bg_quangphucau.classList.toggle('hide_background_quangphucau')
+        }
+        close_bg_quangphucau.addEventListener('click', close_quangphucau_bg)
+    </script>   
+
+</body>
+</html>
